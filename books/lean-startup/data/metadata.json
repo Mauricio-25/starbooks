@@ -1,0 +1,64 @@
+{
+  "id": "lean-startup",
+  "title": "The Lean Startup",
+  "author": {
+    "name": "Eric Ries",
+    "bio": "Eric Ries es un emprendedor y autor estadounidense, reconocido por desarrollar la metodología Lean Startup. Es fundador de IMVU y asesor de muchas startups y empresas Fortune 500.",
+    "image": "/books/lean-startup/images/author.jpg"
+  },
+  "publication": {
+    "year": 2011,
+    "publisher": "Crown Business",
+    "isbn": "978-0-307-88789-4",
+    "pages": 336,
+    "language": "en"
+  },
+  "content": {
+    "category": "Entrepreneurship",
+    "subcategory": "Business Strategy",
+    "targetAudience": "Emprendedores y ejecutivos",
+    "difficulty": "Intermedio",
+    "estimatedReadingTime": "8-10 horas",
+    "audioLength": "8h 32m"
+  },
+  "structure": {
+    "totalSections": 3,
+    "sections": [
+      {
+        "id": 1,
+        "title": "Vision",
+        "subtitle": "Fundamentos del emprendimiento",
+        "duration": "2h 45m",
+        "hasAudio": false,
+        "hasResume": false
+      },
+      {
+        "id": 2,
+        "title": "Steer",
+        "subtitle": "Construir-Medir-Aprender",
+        "duration": "3h 20m",
+        "hasAudio": false,
+        "hasResume": false
+      },
+      {
+        "id": 3,
+        "title": "Accelerate",
+        "subtitle": "Escalamiento y crecimiento",
+        "duration": "2h 27m",
+        "hasAudio": false,
+        "hasResume": false
+      }
+    ]
+  },
+  "resources": {
+    "coverImage": "/books/lean-startup/images/cover.jpg",
+    "audioIntro": "/books/lean-startup/audio/intro.mp3",
+    "fullAudio": "/books/lean-startup/audio/completo.mp3"
+  },
+  "status": {
+    "created": "2024-12-19",
+    "lastUpdated": "2024-12-19",
+    "completionStatus": "Estructura creada",
+    "availableSections": []
+  }
+}

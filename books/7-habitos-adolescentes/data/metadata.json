@@ -1,0 +1,100 @@
+{
+  "id": "7-habitos-adolescentes",
+  "title": "Los 7 Hábitos de los Adolescentes Altamente Efectivos",
+  "author": {
+    "name": "Sean Covey",
+    "bio": "Sean Covey es vicepresidente ejecutivo de FranklinCovey y autor de varios libros bestseller. Hijo de Stephen R. Covey, ha dedicado su carrera a ayudar a las personas a desarrollar liderazgo y efectividad personal.",
+    "image": "/books/7-habitos-adolescentes/images/author.jpg"
+  },
+  "publication": {
+    "year": 1998,
+    "publisher": "Franklin Covey",
+    "isbn": "978-1-929494-17-1",
+    "pages": 256,
+    "language": "es"
+  },
+  "content": {
+    "category": "Desarrollo Personal",
+    "subcategory": "Liderazgo Juvenil",
+    "targetAudience": "Adolescentes y jóvenes adultos",
+    "difficulty": "Intermedio",
+    "estimatedReadingTime": "6-8 horas",
+    "audioLength": "12h 45m"
+  },
+  "structure": {
+    "totalSections": 7,
+    "sections": [
+      {
+        "id": 1,
+        "title": "Hábito 1: Ser Proactivo",
+        "subtitle": "Tomar responsabilidad de tu vida",
+        "duration": "1h 45m",
+        "hasAudio": true,
+        "audioFile": "/books/7-habitos-adolescentes/audio/audio seccion 1.wav",
+        "hasResume": true
+      },
+      {
+        "id": 2,
+        "title": "Hábito 2: Comenzar con el fin en mente",
+        "subtitle": "Definir tu misión y valores",
+        "duration": "1h 50m",
+        "hasAudio": true,
+        "audioFile": "/books/7-habitos-adolescentes/audio/audio seccion 2.wav",
+        "hasResume": true
+      },
+      {
+        "id": 3,
+        "title": "Hábito 3: Poner primero lo primero",
+        "subtitle": "Priorizar lo importante",
+        "duration": "2h 10m",
+        "hasAudio": false,
+        "hasResume": false
+      },
+      {
+        "id": 4,
+        "title": "Hábito 4: Pensar Ganar-Ganar",
+        "subtitle": "Buscar beneficio mutuo",
+        "duration": "1h 55m",
+        "hasAudio": true,
+        "audioFile": "/books/7-habitos-adolescentes/audio/Audio seccion 4.wav",
+        "hasResume": true
+      },
+      {
+        "id": 5,
+        "title": "Hábito 5: Buscar primero entender",
+        "subtitle": "Escuchar empáticamente",
+        "duration": "2h 00m",
+        "hasAudio": false,
+        "hasResume": false
+      },
+      {
+        "id": 6,
+        "title": "Hábito 6: Sinergizar",
+        "subtitle": "Trabajar en equipo",
+        "duration": "1h 40m",
+        "hasAudio": false,
+        "hasResume": false
+      },
+      {
+        "id": 7,
+        "title": "Hábito 7: Afilar la sierra",
+        "subtitle": "Renovación personal",
+        "duration": "1h 25m",
+        "hasAudio": false,
+        "hasResume": false
+      }
+    ]
+  },
+  "resources": {
+    "coverImage": "/books/7-habitos-adolescentes/images/cover.jpg",
+    "audioIntro": "/books/7-habitos-adolescentes/audio/intro.mp3",
+    "fullAudio": "/books/7-habitos-adolescentes/audio/completo.mp3",
+    "originalPdf": "/books/7-habitos-adolescentes/data/original.pdf"
+  },
+  "status": {
+    "created": "2024-12-19",
+    "lastUpdated": "2024-12-21",
+    "completionStatus": "En progreso",
+    "availableSections": [1, 2, 4]
+  }
+}

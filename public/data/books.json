@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "7-habitos-adolescentes",
+    "title": "Los 7 Hábitos de los Adolescentes Altamente Efectivos",
+    "author": "Sean Covey",
+    "cover": "/books/7-habitos-adolescentes/images/Portada de libro.jpg",
+    "category": "Libros Gratuitos",
+    "duration": "12h 45m",
+    "rating": 4.8,
+    "isFree": true,
+    "description": "Una guía práctica y motivadora que adapta los principios de efectividad de Stephen Covey específicamente para adolescentes, ayudándoles a desarrollar hábitos que los llevarán al éxito en todas las áreas de su vida.",
+    "keyTactics": ["Ser Proactivo", "Comenzar con el fin en mente", "Poner primero lo primero", "Pensar Ganar-Ganar", "Buscar primero entender", "Sinergizar", "Afilar la sierra"],
+    "strategicAnalysis": "Sean Covey presenta una adaptación magistral de los 7 hábitos para la audiencia adolescente, utilizando un lenguaje cercano, ejemplos relevantes y herramientas prácticas. El libro se estructura en tres secciones: Victoria Privada (hábitos 1-3), Victoria Pública (hábitos 4-6) y Renovación (hábito 7), proporcionando un marco completo para el desarrollo del carácter y la efectividad personal.",
+    "mindMap": {
+      "center": "7 Hábitos Adolescentes",
+      "nodes": [
+        {
+          "id": "victoria-privada",
+          "label": "Victoria Privada",
+          "description": "Dominio personal: Hábitos 1, 2 y 3",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la diferencia principal entre ser reactivo y ser proactivo?",
+        "options": [
+          "Los proactivos son más inteligentes",
+          "Los proactivos toman responsabilidad de sus respuestas",
+          "Los reactivos son más emocionales",
+          "No hay diferencia real"
+        ],
+        "correct": 1,
+        "explanation": "Ser proactivo significa tomar responsabilidad de nuestras respuestas y decisiones, en lugar de culpar a las circunstancias externas."
+      }
+    ],
+    "audioSample": "/books/7-habitos-adolescentes/audio/audio seccion 2.wav",
+    "textContent": "Los 7 Hábitos de los Adolescentes Altamente Efectivos es una guía transformadora que adapta los principios universales de efectividad específicamente para los desafíos únicos que enfrentan los adolescentes.",
+    "progress": 0
+  },
+  {
+    "id": "decisiones-importantes-vida",
+    "title": "Las 6 Decisiones más importantes de tu Vida",
+    "author": "Sean Covey",
+    "cover": "/images/books/decisiones-sean-covey.png",
+    "category": "Libros Gratuitos",
+    "duration": "8h 30m",
+    "rating": 4.7,
+    "isFree": true,
+    "description": "Una guía esencial que ayuda a los jóvenes a tomar las decisiones más importantes de su vida con sabiduría y propósito.",
+    "keyTactics": ["Toma de decisiones", "Valores personales", "Planificación de vida", "Autoconocimiento"],
+    "strategicAnalysis": "Sean Covey continúa su trabajo con adolescentes, enfocándose en las decisiones críticas que definen el futuro. Proporciona herramientas prácticas para la reflexión y toma de decisiones conscientes.",
+    "mindMap": {
+      "center": "Decisiones Importantes",
+      "nodes": [
+        {
+          "id": "autoconocimiento",
+          "label": "Autoconocimiento",
+          "description": "Conocer tus valores y prioridades",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el primer paso para tomar buenas decisiones?",
+        "options": [
+          "Consultar con otros",
+          "Conocerse a uno mismo",
+          "Analizar las consecuencias",
+          "Seguir la intuición"
+        ],
+        "correct": 1,
+        "explanation": "El autoconocimiento es fundamental para tomar decisiones alineadas con nuestros valores y objetivos."
+      }
+    ],
+    "audioSample": "/audio/decisiones-sample.mp3",
+    "textContent": "Las decisiones que tomas hoy determinarán quién serás mañana...",
+    "progress": 0
+  },
+  {
+    "id": "padre-rico-adolescentes",
+    "title": "Padre Rico, Padre Pobre para Adolescentes",
+    "author": "Robert Kiyosaki",
+    "cover": "/images/books/padre-rico-adolescentes.png",
+    "category": "Libros Gratuitos",
+    "duration": "6h 45m",
+    "rating": 4.6,
+    "isFree": true,
+    "description": "Una adaptación del bestseller mundial dirigida específicamente a adolescentes, enseñando principios fundamentales de educación financiera y mentalidad empresarial desde temprana edad.",
+    "keyTactics": ["Educación financiera", "Mentalidad de abundancia", "Activos vs. Pasivos", "Emprendimiento juvenil"],
+    "strategicAnalysis": "Kiyosaki adapta sus enseñanzas sobre inteligencia financiera para audiencias jóvenes, proporcionando conceptos fundamentales sobre dinero, inversión y emprendimiento que son esenciales para el desarrollo económico temprano.",
+    "mindMap": {
+      "center": "Padre Rico Adolescentes",
+      "nodes": [
+        {
+          "id": "educacion-financiera",
+          "label": "Educación Financiera",
+          "description": "Conceptos básicos de dinero e inversión para jóvenes",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la principal diferencia entre un activo y un pasivo según Kiyosaki?",
+        "options": [
+          "Los activos son más caros",
+          "Los activos ponen dinero en tu bolsillo, los pasivos lo sacan",
+          "Los pasivos son mejores para jóvenes",
+          "No hay diferencia real"
+        ],
+        "correct": 1,
+        "explanation": "Según Kiyosaki, un activo es algo que pone dinero en tu bolsillo, mientras que un pasivo es algo que saca dinero de tu bolsillo."
+      }
+    ],
+    "audioSample": "/audio/padre-rico-adolescentes-sample.mp3",
+    "textContent": "La educación financiera es la base de la libertad económica, y nunca es demasiado temprano para comenzar a aprender sobre dinero e inversión...",
+    "progress": 0
+  },
+  {
+    "id": "sabiduria-laboral-barca",
+    "title": "La Jornada Laboral de 4 Horas",
+    "author": "Jim Ferren",
+    "cover": "/images/books/4-horas-tim-ferriss.png",
+    "category": "Libros Gratuitos",
+    "duration": "7h 15m",
+    "rating": 4.5,
+    "isFree": true,
+    "description": "Lecciones de vida y trabajo extraídas de la sabiduría marítima, aplicadas al mundo laboral moderno.",
+    "keyTactics": ["Trabajo en equipo", "Navegación profesional", "Liderazgo marítimo", "Sabiduría práctica"],
+    "strategicAnalysis": "Ferren utiliza metáforas náuticas para enseñar principios fundamentales del trabajo en equipo y liderazgo, ofreciendo perspectivas únicas sobre la colaboración efectiva.",
+    "mindMap": {
+      "center": "Sabiduría Marítima",
+      "nodes": [
+        {
+          "id": "navegacion-profesional",
+          "label": "Navegación Profesional",
+          "description": "Dirigir la carrera como un capitán navega su barco",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la principal lección de liderazgo que enseña la navegación?",
+        "options": [
+          "Ser autoritario",
+          "Conocer el rumbo y adaptar las velas",
+          "Evitar las tormentas",
+          "Navegar solo"
+        ],
+        "correct": 1,
+        "explanation": "Un buen líder conoce el destino pero sabe adaptar la estrategia según las condiciones cambiantes."
+      }
+    ],
+    "audioSample": "/audio/sabiduria-barca-sample.mp3",
+    "textContent": "Como un capitán experimentado, el líder debe conocer tanto el destino como las corrientes...",
+    "progress": 0
+  },
+  {
+    "id": "mindset-actitud-exito",
+    "title": "Mindset: La Actitud del Éxito",
+    "author": "Carol S. Dweck",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Mental",
+    "duration": "10h 20m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Descubre cómo la mentalidad de crecimiento puede transformar tu vida personal y profesional, liberando tu potencial oculto.",
+    "keyTactics": ["Mentalidad de crecimiento", "Neuroplasticidad", "Aprendizaje continuo", "Resiliencia mental"],
+    "strategicAnalysis": "Dweck revoluciona nuestra comprensión del talento y el éxito, demostrando que la mentalidad es más importante que las habilidades innatas para lograr resultados extraordinarios.",
+    "mindMap": {
+      "center": "Growth Mindset",
+      "nodes": [
+        {
+          "id": "fixed-vs-growth",
+          "label": "Fija vs Crecimiento",
+          "description": "Comparación entre mentalidades limitantes y expansivas",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué caracteriza a una mentalidad de crecimiento?",
+        "options": [
+          "Creer que el talento es fijo",
+          "Evitar los desafíos",
+          "Ver los errores como oportunidades de aprendizaje",
+          "Buscar siempre la aprobación"
+        ],
+        "correct": 2,
+        "explanation": "La mentalidad de crecimiento ve los errores y desafíos como oportunidades para desarrollar nuevas habilidades."
+      }
+    ],
+    "audioSample": "/audio/mindset-sample.mp3",
+    "textContent": "El poder de creer que puedes mejorar...",
+    "progress": 0
+  },
+  {
+    "id": "codigo-mentes-extraordinarias",
+    "title": "El Código de las Mentes Extraordinarias",
+    "author": "Vishen Lakhiani",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Mental",
+    "duration": "11h 15m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Descubre los 10 hábitos no convencionales que practican las personas más exitosas del mundo para lograr resultados extraordinarios.",
+    "keyTactics": ["Hackeo de la realidad", "Brules", "Estados alterados", "Visión expandida"],
+    "strategicAnalysis": "Lakhiani desafía las reglas convencionales y presenta un sistema para reprogramar la mente, combinando sabiduría ancestral con ciencia moderna para acelerar el crecimiento personal.",
+    "mindMap": {
+      "center": "Mentes Extraordinarias",
+      "nodes": [
+        {
+          "id": "10-leyes",
+          "label": "10 Leyes Universales",
+          "description": "Principios para una vida extraordinaria",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué son los 'brules' según Lakhiani?",
+        "options": [
+          "Reglas brillantes",
+          "Reglas tontas que limitamos falsamente",
+          "Técnicas de meditación",
+          "Métodos de productividad"
+        ],
+        "correct": 1,
+        "explanation": "Los 'brules' (bullshit rules) son reglas sociales limitantes que aceptamos sin cuestionar y que frenan nuestro potencial."
+      }
+    ],
+    "audioSample": "/audio/codigo-mentes-sample.mp3",
+    "textContent": "Las personas extraordinarias operan bajo un conjunto diferente de modelos de realidad...",
+    "progress": 0
+  },
+  {
+    "id": "poder-mente-subconsciente-cruz",
+    "title": "El Poder de la Mente Subconsciente",
+    "author": "Dr. Camilo Cruz",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Mental",
+    "duration": "9h 40m",
+    "rating": 4.6,
+    "isPremium": true,
+    "description": "Aprende a programar tu mente subconsciente para eliminar creencias limitantes y crear la realidad que deseas.",
+    "keyTactics": ["Reprogramación mental", "Visualización creativa", "Afirmaciones poderosas", "Eliminación de creencias limitantes"],
+    "strategicAnalysis": "Dr. Cruz presenta técnicas latinoamericanas probadas para acceder al poder del subconsciente, combinando neurociencia con sabiduría práctica para la transformación personal.",
+    "mindMap": {
+      "center": "Reprogramación Mental",
+      "nodes": [
+        {
+          "id": "subconsciente-poderoso",
+          "label": "Subconsciente Poderoso",
+          "description": "Acceso al 95% de tu potencial mental",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué porcentaje de nuestras decisiones toma el subconsciente?",
+        "options": [
+          "20%",
+          "50%",
+          "75%",
+          "95%"
+        ],
+        "correct": 3,
+        "explanation": "Según la neurociencia, aproximadamente el 95% de nuestras decisiones de compra se toman a nivel subconsciente."
+      }
+    ],
+    "audioSample": "/audio/poder-mente-cruz-sample.mp3",
+    "textContent": "Tu mente subconsciente es como un jardín fértil que acepta cualquier semilla...",
+    "progress": 0
+  },
+  {
+    "id": "cerebro-del-nino",
+    "title": "El Cerebro del Niño",
+    "author": "Daniel J. Siegel & Tina Payne Bryson",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Mental",
+    "duration": "8h 25m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Estrategias revolucionarias para nutrir la mente en desarrollo, basadas en los últimos descubrimientos de la neurociencia.",
+    "keyTactics": ["Neurociencia aplicada", "Desarrollo cognitivo", "Regulación emocional infantil", "Estrategias parentales"],
+    "strategicAnalysis": "Los autores traducen complejos hallazgos neurocientíficos en estrategias prácticas para padres y educadores, proporcionando herramientas para criar niños resilientes y emocionalmente inteligentes.",
+    "mindMap": {
+      "center": "Cerebro en Desarrollo",
+      "nodes": [
+        {
+          "id": "integracion-cerebr",
+          "label": "Integración Cerebral",
+          "description": "Conectar hemisferios y regiones cerebrales",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el concepto clave para el desarrollo cerebral saludable?",
+        "options": [
+          "Estimulación constante",
+          "Integración cerebral",
+          "Competencia académica",
+          "Disciplina estricta"
+        ],
+        "correct": 1,
+        "explanation": "La integración cerebral, conectando diferentes regiones del cerebro, es fundamental para el desarrollo emocional y cognitivo saludable."
+      }
+    ],
+    "audioSample": "/audio/cerebro-nino-sample.mp3",
+    "textContent": "El cerebro de un niño es como una casa en construcción...",
+    "progress": 0
+  },
+  {
+    "id": "permiso-para-sentir",
+    "title": "Permiso para Sentir",
+    "author": "Marc Brackett",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Emocional",
+    "duration": "9h 30m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Desarrolla tu inteligencia emocional para crear la vida que realmente deseas, utilizando el poder de las emociones como guía.",
+    "keyTactics": ["Método RULER", "Autoconciencia emocional", "Regulación emocional", "Empatía", "Habilidades sociales"],
+    "strategicAnalysis": "Brackett presenta el método RULER para desarrollar inteligencia emocional, basado en décadas de investigación en Yale sobre el impacto de las emociones en el rendimiento y bienestar.",
+    "mindMap": {
+      "center": "Inteligencia Emocional",
+      "nodes": [
+        {
+          "id": "metodo-ruler",
+          "label": "Método RULER",
+          "description": "Reconocer, Entender, Etiquetar, Expresar, Regular",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué significa el acrónimo RULER?",
+        "options": [
+          "Un método de liderazgo",
+          "Reconocer, Entender, Etiquetar, Expresar, Regular",
+          "Una técnica de meditación",
+          "Un sistema de productividad"
+        ],
+        "correct": 1,
+        "explanation": "RULER es un método para desarrollar inteligencia emocional a través de cinco habilidades clave."
+      }
+    ],
+    "audioSample": "/audio/permiso-sentir-sample.mp3",
+    "textContent": "Las emociones son datos, no direcciones...",
+    "progress": 0
+  },
+  {
+    "id": "dones-imperfeccion",
+    "title": "Los Dones de la Imperfección",
+    "author": "Brené Brown",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Emocional",
+    "duration": "7h 50m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Libérate del perfeccionismo y abraza la vulnerabilidad para vivir con coraje, compasión y conexión auténtica.",
+    "keyTactics": ["Vulnerabilidad como fortaleza", "Autenticidad", "Autocompasión", "Coraje emocional"],
+    "strategicAnalysis": "Brown desafía las nociones tradicionales de fortaleza, demostrando que abrazar la imperfección y vulnerabilidad son los caminos hacia una vida plena y auténtica.",
+    "mindMap": {
+      "center": "Vida Auténtica",
+      "nodes": [
+        {
+          "id": "guidepost-wholehearted",
+          "label": "10 Guideposts",
+          "description": "Principios para vivir de corazón completo",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el regalo más grande de la imperfección según Brown?",
+        "options": [
+          "La perfección eventual",
+          "La autenticidad y conexión",
+          "La superioridad sobre otros",
+          "La eliminación del miedo"
+        ],
+        "correct": 1,
+        "explanation": "La imperfección nos regala la autenticidad y la capacidad de conectar genuinamente con otros."
+      }
+    ],
+    "audioSample": "/audio/dones-imperfeccion-sample.mp3",
+    "textContent": "La imperfección es hermosa, la locura es genialidad...",
+    "progress": 0
+  },
+  {
+    "id": "verdad-motivacion",
+    "title": "La Sorprendente Verdad sobre Qué nos Motiva",
+    "author": "Daniel H. Pink",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Emocional",
+    "duration": "8h 20m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Descubre la ciencia real detrás de la motivación humana y cómo aplicarla para lograr mayor satisfacción y rendimiento.",
+    "keyTactics": ["Motivación intrínseca", "Autonomía", "Maestría", "Propósito"],
+    "strategicAnalysis": "Pink desafía los sistemas tradicionales de recompensas, presentando evidencia científica de que la motivación intrínseca basada en autonomía, maestría y propósito es más efectiva.",
+    "mindMap": {
+      "center": "Motivación 3.0",
+      "nodes": [
+        {
+          "id": "autonomia-maestria-proposito",
+          "label": "Autonomía, Maestría, Propósito",
+          "description": "Los tres pilares de la motivación intrínseca",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuáles son los tres elementos de la Motivación 3.0?",
+        "options": [
+          "Dinero, poder, fama",
+          "Autonomía, maestría, propósito",
+          "Competencia, reconocimiento, seguridad",
+          "Metas, recompensas, castigos"
+        ],
+        "correct": 1,
+        "explanation": "La motivación intrínseca se basa en la autonomía para dirigir nuestras vidas, la maestría para mejorar y el propósito para contribuir."
+      }
+    ],
+    "audioSample": "/audio/motivacion-sample.mp3",
+    "textContent": "Las recompensas externas pueden extinguir la motivación intrínseca...",
+    "progress": 0
+  },
+  {
+    "id": "inteligencia-emocional-goleman",
+    "title": "Inteligencia Emocional",
+    "author": "Daniel Goleman",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Emocional",
+    "duration": "12h 40m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "El libro revolucionario que transformó nuestra comprensión de la inteligencia, demostrando que el éxito depende más de la inteligencia emocional que del IQ.",
+    "keyTactics": ["Autoconciencia", "Autorregulación", "Motivación", "Empatía", "Habilidades sociales"],
+    "strategicAnalysis": "Goleman presenta las cinco competencias de la inteligencia emocional, respaldadas por investigación neurocientífica, que determinan el éxito en la vida personal y profesional.",
+    "mindMap": {
+      "center": "5 Competencias IE",
+      "nodes": [
+        {
+          "id": "competencias-personales",
+          "label": "Competencias Personales",
+          "description": "Autoconciencia, autorregulación y motivación",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuáles son las cinco competencias de la inteligencia emocional?",
+        "options": [
+          "Lógica, memoria, cálculo, análisis, síntesis",
+          "Autoconciencia, autorregulación, motivación, empatía, habilidades sociales",
+          "Lectura, escritura, matemáticas, ciencias, arte",
+          "Planificación, organización, ejecución, control, evaluación"
+        ],
+        "correct": 1,
+        "explanation": "Las cinco competencias de la IE son fundamentales para el éxito personal y profesional."
+      }
+    ],
+    "audioSample": "/audio/ie-goleman-sample.mp3",
+    "textContent": "La inteligencia emocional es la capacidad de reconocer nuestros propios sentimientos...",
+    "progress": 0
+  },
+  {
+    "id": "hombre-rico-babilonia",
+    "title": "El Hombre Más Rico de Babilonia",
+    "author": "George S. Clason",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Financiera",
+    "duration": "6h 15m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Principios atemporales de riqueza y prosperidad narrados a través de parábolas de la antigua Babilonia.",
+    "keyTactics": ["Ahorro del 10%", "Inversión sabia", "Protección del capital", "Aumento de ingresos"],
+    "strategicAnalysis": "Clason utiliza parábolas antiguas para enseñar principios financieros universales que siguen siendo relevantes hoy, enfocándose en la disciplina y la sabiduría práctica.",
+    "mindMap": {
+      "center": "Riqueza de Babilonia",
+      "nodes": [
+        {
+          "id": "siete-remedios",
+          "label": "Siete Remedios para una Bolsa Vacía",
+          "description": "Principios fundamentales de construcción de riqueza",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la primera regla del oro según el libro?",
+        "options": [
+          "Gastar todo lo que ganas",
+          "Ahorrar al menos el 10% de tus ingresos",
+          "Invertir en negocios arriesgados",
+          "Pedir prestado para invertir"
+        ],
+        "correct": 1,
+        "explanation": "La primera regla es guardar al menos una décima parte de todo lo que ganes."
+      }
+    ],
+    "audioSample": "/audio/babilonia-sample.mp3",
+    "textContent": "Una parte de todo lo que ganes es tuyo para quedártelo...",
+    "progress": 0
+  },
+  {
+    "id": "secretos-mente-millonaria",
+    "title": "Los Secretos de la Mente Millonaria",
+    "author": "T. Harv Eker",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Financiera",
+    "duration": "7h 45m",
+    "rating": 4.6,
+    "isPremium": true,
+    "description": "Descubre y cambia tu 'modelo de dinero' interno para crear riqueza y abundancia financiera duradera.",
+    "keyTactics": ["Modelo de dinero", "Archivos de riqueza", "Programación mental", "Declaraciones de poder"],
+    "strategicAnalysis": "Eker identifica 17 diferencias clave en el pensamiento entre ricos y pobres, proporcionando herramientas para reprogramar creencias limitantes sobre el dinero.",
+    "mindMap": {
+      "center": "Mente Millonaria",
+      "nodes": [
+        {
+          "id": "17-archivos-riqueza",
+          "label": "17 Archivos de Riqueza",
+          "description": "Diferencias de pensamiento entre ricos y pobres",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Según Eker, ¿qué determina tu éxito financiero?",
+        "options": [
+          "Tu educación formal",
+          "Tu modelo mental sobre el dinero",
+          "Tu familia de origen",
+          "Tu ubicación geográfica"
+        ],
+        "correct": 1,
+        "explanation": "Tu modelo mental sobre el dinero (creencias, emociones y patrones) determina tu éxito financiero."
+      }
+    ],
+    "audioSample": "/audio/mente-millonaria-sample.mp3",
+    "textContent": "Tu éxito financiero está determinado por tu modelo de dinero...",
+    "progress": 0
+  },
+  {
+    "id": "piense-hagase-rico",
+    "title": "Piense y Hágase Rico",
+    "author": "Napoleon Hill",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Financiera",
+    "duration": "10h 30m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Los 13 principios fundamentales para acumular riqueza, basados en el estudio de 500 millonarios estadounidenses.",
+    "keyTactics": ["Deseo ardiente", "Fe", "Autosugestión", "Conocimiento especializado", "Imaginación", "Planeación organizada"],
+    "strategicAnalysis": "Hill presenta un sistema completo para el logro de riqueza basado en 20 años de investigación con los hombres más ricos de América, revelando los principios mentales del éxito financiero.",
+    "mindMap": {
+      "center": "13 Principios de Riqueza",
+      "nodes": [
+        {
+          "id": "poder-pensamiento",
+          "label": "Poder del Pensamiento",
+          "description": "Los pensamientos se convierten en cosas",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el primer paso hacia la riqueza según Hill?",
+        "options": [
+          "Conseguir un trabajo bien pagado",
+          "Tener un deseo ardiente específico",
+          "Ahorrar dinero",
+          "Invertir en bolsa"
+        ],
+        "correct": 1,
+        "explanation": "El deseo ardiente y específico de riqueza es el punto de partida de toda acumulación de riqueza."
+      }
+    ],
+    "audioSample": "/audio/piense-hagase-rico-sample.mp3",
+    "textContent": "Todo logro, toda riqueza ganada, tiene su comienzo en una idea...",
+    "progress": 0
+  },
+  {
+    "id": "millonario-puerta-lado",
+    "title": "El Millonario de la Puerta de al Lado",
+    "author": "Thomas J. Stanley & William D. Danko",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Financiera",
+    "duration": "11h 20m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Un estudio exhaustivo sobre los hábitos y características reales de los millonarios estadounidenses, destruyendo mitos sobre la riqueza.",
+    "keyTactics": ["Frugalidad inteligente", "Inversión disciplinada", "Educación financiera", "Trabajo duro"],
+    "strategicAnalysis": "Basado en 20 años de investigación, revela que los verdaderos millonarios viven por debajo de sus posibilidades, invierten sabiamente y priorizan la independencia financiera sobre el estatus.",
+    "mindMap": {
+      "center": "Millonario Real",
+      "nodes": [
+        {
+          "id": "habitos-millonarios",
+          "label": "7 Hábitos de Millonarios",
+          "description": "Comportamientos comunes de personas adineradas",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la característica principal de los millonarios reales?",
+        "options": [
+          "Gastan en lujos constantemente",
+          "Viven por debajo de sus posibilidades",
+          "Siempre buscan aparecer ricos",
+          "Heredaron toda su riqueza"
+        ],
+        "correct": 1,
+        "explanation": "Los verdaderos millonarios típicamente viven por debajo de sus posibilidades y ahorran e invierten la diferencia."
+      }
+    ],
+    "audioSample": "/audio/millonario-puerta-sample.mp3",
+    "textContent": "La riqueza se mide por el patrimonio neto, no por los ingresos...",
+    "progress": 0
+  },
+  {
+    "id": "vaca-purpura",
+    "title": "La Vaca Púrpura",
+    "author": "Seth Godin",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia de Negocios Digitales",
+    "duration": "5h 30m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Descubre por qué ser notable es la única manera de que tu negocio sea exitoso en el mundo actual saturado de opciones.",
+    "keyTactics": ["Marketing notable", "Innovación disruptiva", "Purple Cow", "Otaku"],
+    "strategicAnalysis": "Godin argumenta que en un mundo lleno de ruido, solo lo verdaderamente notable (como una vaca púrpura) puede captar y mantener la atención del mercado.",
+    "mindMap": {
+      "center": "Purple Cow",
+      "nodes": [
+        {
+          "id": "notable-marketing",
+          "label": "Marketing Notable",
+          "description": "Crear productos y servicios que destaquen",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué representa la 'Vaca Púrpura'?",
+        "options": [
+          "Un producto caro",
+          "Algo verdaderamente notable y memorable",
+          "Una estrategia de marketing tradicional",
+          "Un error de diseño"
+        ],
+        "correct": 1,
+        "explanation": "La Vaca Púrpura representa algo tan notable y memorable que las personas no pueden evitar hablar de ello."
+      }
+    ],
+    "audioSample": "/audio/vaca-purpura-sample.mp3",
+    "textContent": "En un mundo lleno de vacas marrones, una vaca púrpura sería notable...",
+    "progress": 0
+  },
+  {
+    "id": "lean-startup",
+    "title": "El Método Lean Startup",
+    "author": "Eric Ries",
+    "cover": "/images/books/lean-startup.jpg",
+    "category": "Inteligencia de Negocios Digitales",
+    "duration": "8h 32m",
+    "rating": 4.6,
+    "isPremium": true,
+    "description": "Una metodología revolucionaria para crear negocios exitosos y lanzar productos que los clientes realmente quieren.",
+    "keyTactics": ["Construir-Medir-Aprender", "MVP", "Innovación Contable", "Pivotear"],
+    "strategicAnalysis": "Ries presenta un enfoque científico para el emprendimiento que elimina el desperdicio y acelera el aprendizaje. Su metodología de construir-medir-aprender permite a las startups validar hipótesis rápidamente y tomar decisiones basadas en datos reales del mercado.",
+    "mindMap": {
+      "center": "Lean Startup",
+      "nodes": [
+        {
+          "id": "mvp",
+          "label": "Producto Mínimo Viable",
+          "description": "Versión básica del producto para validar hipótesis",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el objetivo principal de un MVP?",
+        "options": [
+          "Crear un producto perfecto",
+          "Aprender lo máximo posible con el mínimo esfuerzo",
+          "Impresionar a los inversores",
+          "Superar a la competencia"
+        ],
+        "correct": 1,
+        "explanation": "Un MVP busca maximizar el aprendizaje validado sobre los clientes con el menor esfuerzo posible."
+      }
+    ],
+    "audioSample": "/audio/lean-startup-sample.mp3",
+    "textContent": "En un mundo donde las nuevas tecnologías aparecen de la noche a la mañana...",
+    "progress": 0
+  },
+  {
+    "id": "vendele-mente-gente",
+    "title": "Véndele a la Mente, no a la Gente",
+    "author": "Jürgen Klaric",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia de Negocios Digitales",
+    "duration": "9h 15m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Descubre los secretos del neuromarketing para influir en las decisiones de compra a nivel subconsciente.",
+    "keyTactics": ["Neuromarketing", "Códigos inconscientes", "Persuasión subliminal", "Gatillos mentales"],
+    "strategicAnalysis": "Klaric revela cómo el cerebro toma decisiones de compra y presenta técnicas avanzadas de neuromarketing para crear mensajes que realmente conecten con el subconsciente del consumidor.",
+    "mindMap": {
+      "center": "Neuromarketing",
+      "nodes": [
+        {
+          "id": "cerebro-consumidor",
+          "label": "Cerebro del Consumidor",
+          "description": "Como funciona la mente al decidir comprar",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué porcentaje de nuestras decisiones de compra son inconscientes?",
+        "options": [
+          "30%",
+          "50%",
+          "75%",
+          "95%"
+        ],
+        "correct": 3,
+        "explanation": "Según la neurociencia, aproximadamente el 95% de nuestras decisiones de compra se toman a nivel subconsciente."
+      }
+    ],
+    "audioSample": "/audio/vendele-mente-sample.mp3",
+    "textContent": "No vendas productos, vende experiencias; no vendas servicios, vende sensaciones...",
+    "progress": 0
+  },
+  {
+    "id": "habitos-ser-millonario",
+    "title": "Hábitos para Ser Millonario",
+    "author": "Brian Tracy",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia de Negocios Digitales",
+    "duration": "9h 15m",
+    "rating": 4.5,
+    "isPremium": true,
+    "description": "21 hábitos prácticos que han utilizado las personas más exitosas del mundo para crear riqueza y abundancia.",
+    "keyTactics": ["Hábitos de éxito", "Disciplina financiera", "Mentalidad millonaria", "Acción consistente"],
+    "strategicAnalysis": "Tracy destila décadas de experiencia en desarrollo personal y de negocios en 21 hábitos específicos que cualquiera puede implementar para mejorar sus resultados financieros.",
+    "mindMap": {
+      "center": "21 Hábitos Millonarios",
+      "nodes": [
+        {
+          "id": "habitos-diarios",
+          "label": "Hábitos Diarios",
+          "description": "Rutinas que construyen riqueza a largo plazo",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el hábito más importante para crear riqueza según Tracy?",
+        "options": [
+          "Trabajar muchas horas",
+          "Ahorrar dinero regularmente",
+          "Pensar y planificar constantemente",
+          "Invertir en acciones"
+        ],
+        "correct": 2,
+        "explanation": "Tracy enfatiza que pensar y planificar constantemente es la base de todos los demás hábitos de éxito."
+      }
+    ],
+    "audioSample": "/audio/habitos-millonario-sample.mp3",
+    "textContent": "Los hábitos son como cables: tejemos un hilo cada día hasta que se vuelven tan fuertes...",
+    "progress": 0
+  },
+  {
+    "id": "spark",
+    "title": "Spark",
+    "author": "John J. Ratey",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Física",
+    "duration": "10h 45m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Descubre cómo el ejercicio físico no solo transforma tu cuerpo, sino que también optimiza tu cerebro para el rendimiento máximo.",
+    "keyTactics": ["Ejercicio y neuroplasticidad", "BDNF", "Química cerebral", "Rendimiento cognitivo"],
+    "strategicAnalysis": "Ratey revela la conexión científica entre ejercicio físico y función cerebral, demostrando que el movimiento es el factor más poderoso para optimizar el aprendizaje, la memoria y el rendimiento mental.",
+    "mindMap": {
+      "center": "Ejercicio = Medicina Cerebral",
+      "nodes": [
+        {
+          "id": "bdnf-neurotrofinas",
+          "label": "BDNF y Neurotrofinas",
+          "description": "Proteínas que nutren y protegen las neuronas",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué es el BDNF y por qué es importante?",
+        "options": [
+          "Un tipo de ejercicio",
+          "Una proteína que actúa como fertilizante para el cerebro",
+          "Un suplemento nutricional",
+          "Una técnica de meditación"
+        ],
+        "correct": 1,
+        "explanation": "El BDNF (Factor Neurotrófico Derivado del Cerebro) actúa como fertilizante para el cerebro, promoviendo el crecimiento de nuevas neuronas."
+      }
+    ],
+    "audioSample": "/audio/spark-sample.mp3",
+    "textContent": "El ejercicio es la única cosa probada que mejora la función cerebral...",
+    "progress": 0
+  },
+  {
+    "id": "habitos-atomicos",
+    "title": "Hábitos Atómicos",
+    "author": "James Clear",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Física",
+    "duration": "9h 20m",
+    "rating": 4.9,
+    "isPremium": true,
+    "description": "Una guía práctica y comprobada para construir buenos hábitos y romper los malos, basada en la ciencia del cambio de comportamiento.",
+    "keyTactics": ["Regla del 1%", "Stacking de hábitos", "Diseño de entorno", "Identidad basada en hábitos"],
+    "strategicAnalysis": "Clear presenta un sistema práctico para el cambio de hábitos basado en cuatro leyes simples: hacerlo obvio, atractivo, fácil y satisfactorio. Su enfoque en mejoras del 1% diario demuestra el poder del crecimiento compuesto.",
+    "mindMap": {
+      "center": "Hábitos Atómicos",
+      "nodes": [
+        {
+          "id": "cuatro-leyes",
+          "label": "Cuatro Leyes del Cambio",
+          "description": "Obvio, Atractivo, Fácil, Satisfactorio",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la regla del 1% en los hábitos atómicos?",
+        "options": [
+          "Hacer 1% más de ejercicio",
+          "Mejorar 1% cada día para obtener resultados extraordinarios",
+          "Dedicar 1% del día a hábitos",
+          "Cambiar solo 1% de tus hábitos"
+        ],
+        "correct": 1,
+        "explanation": "Mejorar solo 1% cada día resulta en ser 37 veces mejor al final del año debido al poder del crecimiento compuesto."
+      }
+    ],
+    "audioSample": "/audio/habitos-atomicos-sample.mp3",
+    "textContent": "Los cambios que parecen pequeños e insignificantes al principio se componen en resultados notables...",
+    "progress": 0
+  },
+  {
+    "id": "revolucion-glucosa",
+    "title": "La Revolución de la Glucosa",
+    "author": "Jessie Inchauspé",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Física",
+    "duration": "8h 10m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Descubre cómo los picos de glucosa afectan tu energía, estado de ánimo y salud, y aprende trucos simples para estabilizarla.",
+    "keyTactics": ["Estabilización de glucosa", "Orden de comidas", "Vinagre antes de comer", "Caminar después de comer"],
+    "strategicAnalysis": "Inchauspé traduce la ciencia compleja de la glucosa en consejos prácticos y fáciles de implementar que pueden transformar la energía, el estado de ánimo y la salud general.",
+    "mindMap": {
+      "center": "Revolución Glucosa",
+      "nodes": [
+        {
+          "id": "hacks-glucosa",
+          "label": "10 Hacks de Glucosa",
+          "description": "Trucos simples para estabilizar la glucosa",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es uno de los hacks más simples para estabilizar la glucosa?",
+        "options": [
+          "Eliminar todos los carbohidratos",
+          "Tomar vinagre antes de las comidas",
+          "Comer solo frutas",
+          "Ayunar 24 horas"
+        ],
+        "correct": 1,
+        "explanation": "Tomar una cucharada de vinagre en agua antes de las comidas puede reducir significativamente los picos de glucosa."
+      }
+    ],
+    "audioSample": "/audio/revolucion-glucosa-sample.mp3",
+    "textContent": "Los picos de glucosa son la causa oculta de muchos problemas de salud modernos...",
+    "progress": 0
+  },
+  {
+    "id": "cuerpo-lleva-cuenta",
+    "title": "El Cuerpo Lleva la Cuenta",
+    "author": "Bessel van der Kolk",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Física",
+    "duration": "16h 30m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Una exploración revolucionaria de cómo el trauma se almacena en el cuerpo y cómo pueden sanarse tanto la mente como el cuerpo.",
+    "keyTactics": ["Trauma corporal", "Regulación nerviosa", "Terapias somáticas", "Mindfulness corporal"],
+    "strategicAnalysis": "Van der Kolk integra décadas de investigación clínica para demostrar que el trauma vive en el cuerpo y que la curación debe involucrar enfoques que reconecten mente y cuerpo.",
+    "mindMap": {
+      "center": "Trauma y Cuerpo",
+      "nodes": [
+        {
+          "id": "sistema-nervioso",
+          "label": "Sistema Nervioso",
+          "description": "Cómo el trauma afecta la regulación nerviosa",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Dónde se almacena principalmente el trauma según van der Kolk?",
+        "options": [
+          "Solo en la mente",
+          "En el cuerpo y el sistema nervioso",
+          "En la memoria consciente",
+          "En los genes únicamente"
+        ],
+        "correct": 1,
+        "explanation": "El trauma se almacena en el cuerpo y el sistema nervioso, no solo en la memoria consciente."
+      }
+    ],
+    "audioSample": "/audio/cuerpo-cuenta-sample.mp3",
+    "textContent": "El cuerpo lleva la cuenta, incluso cuando la mente prefiere olvidar...",
+    "progress": 0
+  },
+  {
+    "id": "monje-vendio-ferrari",
+    "title": "El Monje que Vendió su Ferrari",
+    "author": "Robin Sharma",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Espiritual",
+    "duration": "7h 45m",
+    "rating": 4.6,
+    "isPremium": true,
+    "description": "Una fábula espiritual sobre un abogado exitoso que abandona su vida materialista para encontrar la verdadera felicidad y propósito.",
+    "keyTactics": ["Propósito de vida", "Mindfulness", "Equilibrio vida-trabajo", "Crecimiento espiritual"],
+    "strategicAnalysis": "Sharma utiliza una narrativa cautivadora para enseñar principios atemporales de desarrollo personal, equilibrio y búsqueda del propósito auténtico más allá del éxito material.",
+    "mindMap": {
+      "center": "Vida con Propósito",
+      "nodes": [
+        {
+          "id": "siete-virtudes",
+          "label": "Siete Virtudes",
+          "description": "Principios para una vida plena y significativa",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el mensaje principal del monje?",
+        "options": [
+          "El dinero es lo más importante",
+          "La verdadera riqueza está en el crecimiento personal y el propósito",
+          "Hay que abandonar todo para ser feliz",
+          "El trabajo es una pérdida de tiempo"
+        ],
+        "correct": 1,
+        "explanation": "El libro enseña que la verdadera riqueza proviene del crecimiento personal, las relaciones significativas y vivir con propósito."
+      }
+    ],
+    "audioSample": "/audio/monje-ferrari-sample.mp3",
+    "textContent": "La calidad de tu vida está determinada por la calidad de tus pensamientos...",
+    "progress": 0
+  },
+  {
+    "id": "vida-con-proposito",
+    "title": "Una Vida con Propósito",
+    "author": "Rick Warren",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Espiritual",
+    "duration": "12h 15m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Descubre los cinco propósitos para los que fuiste creado y cómo vivir una vida de significado y impacto duradero.",
+    "keyTactics": ["Los 5 propósitos", "Crecimiento espiritual", "Servicio", "Comunidad"],
+    "strategicAnalysis": "Warren presenta un viaje de 40 días para descubrir el propósito de vida basado en principios espirituales, enfocándose en adoración, comunión, discipulado, ministerio y misión.",
+    "mindMap": {
+      "center": "5 Propósitos de Vida",
+      "nodes": [
+        {
+          "id": "propositos-fundamentales",
+          "label": "Propósitos Fundamentales",
+          "description": "Adoración, Comunión, Discipulado, Ministerio, Misión",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuáles son los cinco propósitos fundamentales según Warren?",
+        "options": [
+          "Dinero, fama, poder, placer, seguridad",
+          "Adoración, comunión, discipulado, ministerio, misión",
+          "Trabajo, familia, amigos, salud, diversión",
+          "Conocimiento, sabiduría, amor, paz, alegría"
+        ],
+        "correct": 1,
+        "explanation": "Los cinco propósitos son adoración, comunión, discipulado, ministerio y misión, que forman un vida equilibrada y significativa."
+      }
+    ],
+    "audioSample": "/audio/vida-proposito-sample.mp3",
+    "textContent": "No se trata de ti... El propósito de tu vida es mucho mayor que tu felicidad personal...",
+    "progress": 0
+  },
+  {
+    "id": "elemento",
+    "title": "El Elemento",
+    "author": "Ken Robinson",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Espiritual",
+    "duration": "10h 30m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Descubre cómo encontrar tu pasión y transformar tu vida cuando haces aquello para lo que naciste.",
+    "keyTactics": ["Descubrimiento de talento", "Pasión personal", "Creatividad", "Realización personal"],
+    "strategicAnalysis": "Robinson revoluciona la educación y el desarrollo personal al demostrar que todos tenemos un 'elemento' único donde convergen nuestras habilidades naturales y pasiones más profundas.",
+    "mindMap": {
+      "center": "El Elemento",
+      "nodes": [
+        {
+          "id": "talento-pasion",
+          "label": "Talento + Pasión",
+          "description": "La intersección donde nacen los logros extraordinarios",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué es 'El Elemento' según Ken Robinson?",
+        "options": [
+          "Un elemento químico",
+          "Donde se encuentran tu talento natural y tu pasión",
+          "Una técnica de estudio",
+          "Un método de productividad"
+        ],
+        "correct": 1,
+        "explanation": "El Elemento es el punto donde convergen las habilidades naturales y las pasiones personales, creando el potencial para la excelencia."
+      }
+    ],
+    "audioSample": "/audio/elemento-sample.mp3",
+    "textContent": "El Elemento es el punto donde se encuentran las cosas que te gusta hacer y las que se te dan bien...",
+    "progress": 0
+  },
+  {
+    "id": "hombre-busca-sentido",
+    "title": "El Hombre en Busca de Sentido",
+    "author": "Viktor E. Frankl",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Espiritual",
+    "duration": "6h 45m",
+    "rating": 4.9,
+    "isPremium": true,
+    "description": "La extraordinaria experiencia de un psiquiatra en los campos de concentración nazi y su revolucionaria teoría sobre el sentido de la vida.",
+    "keyTactics": ["Logoterapia", "Búsqueda de sentido", "Resiliencia extrema", "Responsabilidad personal"],
+    "strategicAnalysis": "Frankl demuestra que la búsqueda de sentido, no el placer o el poder, es la motivación primaria humana. Su experiencia en campos de concentración valida empíricamente sus teorías.",
+    "mindMap": {
+      "center": "Búsqueda de Sentido",
+      "nodes": [
+        {
+          "id": "logoterapia",
+          "label": "Logoterapia",
+          "description": "Terapia centrada en la búsqueda de sentido",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la motivación primaria humana según Frankl?",
+        "options": [
+          "La búsqueda de placer",
+          "La búsqueda de poder",
+          "La búsqueda de sentido",
+          "La búsqueda de dinero"
+        ],
+        "correct": 2,
+        "explanation": "Frankl demostró que la búsqueda de sentido y propósito es la motivación más fundamental del ser humano."
+      }
+    ],
+    "audioSample": "/audio/hombre-busca-sentido-sample.mp3",
+    "textContent": "Todo puede serle arrebatado a un hombre menos una cosa: la libertad de elegir su actitud...",
+    "progress": 0
+  },
+  {
+    "id": "ganar-amigos-influir",
+    "title": "Cómo Ganar Amigos e Influir sobre las Personas",
+    "author": "Dale Carnegie",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Social",
+    "duration": "9h 15m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Los principios fundamentales para mejorar las relaciones interpersonales y desarrollar habilidades de liderazgo efectivo.",
+    "keyTactics": ["Habilidades interpersonales", "Influencia positiva", "Comunicación efectiva", "Liderazgo natural"],
+    "strategicAnalysis": "Carnegie presenta técnicas atemporales para construir relaciones genuinas, influir positivamente y liderar con autenticidad, basadas en el respeto mutuo y la comprensión humana.",
+    "mindMap": {
+      "center": "Relaciones Efectivas",
+      "nodes": [
+        {
+          "id": "principios-fundamentales",
+          "label": "Principios Fundamentales",
+          "description": "Reglas básicas para las relaciones humanas exitosas",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es el principio más importante para ganar amigos según Carnegie?",
+        "options": [
+          "Ser siempre el centro de atención",
+          "Mostrar interés genuino en los demás",
+          "Hablar solo de tus logros",
+          "Criticar constructivamente a otros"
+        ],
+        "correct": 1,
+        "explanation": "Mostrar interés genuino en los demás es la base para construir relaciones auténticas y duraderas."
+      }
+    ],
+    "audioSample": "/audio/ganar-amigos-sample.mp3",
+    "textContent": "Puedes hacer más amigos en dos meses interesándote en los demás...",
+    "progress": 0
+  },
+  {
+    "id": "poder-presencia",
+    "title": "El Poder de la Presencia",
+    "author": "Amy Cuddy",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Social",
+    "duration": "8h 50m",
+    "rating": 4.6,
+    "isPremium": true,
+    "description": "Descubre cómo tu lenguaje corporal moldea quien eres y cómo pequeños cambios pueden generar grandes resultados.",
+    "keyTactics": ["Lenguaje corporal", "Power posing", "Presencia personal", "Confianza corporal"],
+    "strategicAnalysis": "Cuddy revela cómo adoptar posturas de poder puede cambiar no solo cómo otros nos ven, sino cómo nos vemos a nosotros mismos, incrementando confianza y presencia.",
+    "mindMap": {
+      "center": "Presencia Poderosa",
+      "nodes": [
+        {
+          "id": "power-posing",
+          "label": "Power Posing",
+          "description": "Posturas que incrementan confianza y presencia",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuánto tiempo necesitas mantener una postura de poder para ver efectos?",
+        "options": [
+          "30 segundos",
+          "2 minutos",
+          "5 minutos",
+          "10 minutos"
+        ],
+        "correct": 1,
+        "explanation": "Solo 2 minutos de power posing pueden aumentar significativamente los niveles de testosterona y reducir el cortisol."
+      }
+    ],
+    "audioSample": "/audio/poder-presencia-sample.mp3",
+    "textContent": "No finjas hasta que lo logres, finge hasta que te conviertas en eso...",
+    "progress": 0
+  },
+  {
+    "id": "conversaciones-cruciales",
+    "title": "Conversaciones Cruciales",
+    "author": "Kerry Patterson et al.",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Social",
+    "duration": "10h 30m",
+    "rating": 4.7,
+    "isPremium": true,
+    "description": "Herramientas para hablar cuando las emociones están altas y los riesgos son importantes, manteniendo relaciones saludables.",
+    "keyTactics": ["Comunicación bajo presión", "Diálogo efectivo", "Gestión de conflictos", "Seguridad psicológica"],
+    "strategicAnalysis": "Los autores presentan técnicas probadas para navegar conversaciones difíciles, crear seguridad psicológica y lograr resultados positivos incluso en situaciones de alta tensión.",
+    "mindMap": {
+      "center": "Conversaciones Cruciales",
+      "nodes": [
+        {
+          "id": "dialogo-seguro",
+          "label": "Diálogo Seguro",
+          "description": "Crear un espacio donde todos puedan compartir abiertamente",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Qué es lo primero que debes hacer en una conversación crucial?",
+        "options": [
+          "Exponer tu punto de vista",
+          "Crear seguridad psicológica",
+          "Criticar la posición del otro",
+          "Establecer tu autoridad"
+        ],
+        "correct": 1,
+        "explanation": "Crear seguridad psicológica es fundamental para que todas las partes puedan compartir sus perspectivas abiertamente."
+      }
+    ],
+    "audioSample": "/audio/conversaciones-cruciales-sample.mp3",
+    "textContent": "Las conversaciones cruciales son aquellas donde las opiniones varían, las emociones están altas y los riesgos son importantes...",
+    "progress": 0
+  },
+  {
+    "id": "arte-amar",
+    "title": "El Arte de Amar",
+    "author": "Erich Fromm",
+    "cover": "/images/books/placeholder.svg",
+    "category": "Inteligencia Social",
+    "duration": "7h 20m",
+    "rating": 4.8,
+    "isPremium": true,
+    "description": "Una exploración profunda del amor como arte que debe ser aprendido, practicado y dominado para una vida plena.",
+    "keyTactics": ["Amor maduro", "Autoamor", "Amor fraternal", "Amor universal"],
+    "strategicAnalysis": "Fromm examina el amor desde una perspectiva psicológica, filosófica y social, distinguiendo entre amor inmaduro (necesidad) y amor maduro (dar y cuidar).",
+    "mindMap": {
+      "center": "Arte de Amar",
+      "nodes": [
+        {
+          "id": "tipos-amor",
+          "label": "Tipos de Amor",
+          "description": "Amor fraternal, maternal, erótico, de sí mismo y de Dios",
+          "isExpanded": false,
+          "level": 1
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "¿Cuál es la diferencia entre amor inmaduro y maduro según Fromm?",
+        "options": [
+          "La edad de las personas",
+          "Inmaduro es necesitar, maduro es dar",
+          "Inmaduro es físico, maduro es mental",
+          "No hay diferencia real"
+        ],
+        "correct": 1,
+        "explanation": "El amor inmaduro se basa en la necesidad ('te amo porque te necesito'), mientras que el maduro se basa en dar ('te necesito porque te amo')."
+      }
+    ],
+    "audioSample": "/audio/arte-amar-sample.mp3",
+    "textContent": "El amor inmaduro dice: 'Te amo porque te necesito'. El amor maduro dice: 'Te necesito porque te amo'...",
+    "progress": 0
+  }
+]

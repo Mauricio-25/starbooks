@@ -1,0 +1,59 @@
+Hola, soy Henry Orellana y hoy te resumiré “Los 7 hábitos de los adolescentes altamente efectivos” de Sean Covey. Ponte cómodo: durante los próximos nueve minutos te compartiré las ideas esenciales de cada capítulo, las compararé con la realidad de 2025 y te daré ejemplos prácticos para emprendedores modernos.
+
+1. Sé proactivo – “Yo soy la fuerza”
+Covey abre con la idea de que antes de conquistar el mundo debes conquistar tu interior: las “victorias privadas” anteceden a las públicas 
+.
+Hoy: En un ecosistema donde las startups pivotan cada trimestre y la IA reescribe modelos de negocio, ser proactivo equivale a dejar de culpar al algoritmo o al mercado y asumir la responsabilidad de iterar tu producto antes que sea tarde.
+Ejemplo emprendedor: Cuando OpenAI liberó las nuevas API, cientos de fundadores rediseñaron su road‑map en una semana; los reactivos, en cambio, perdieron tracción. Pregúntate: ¿qué está bajo mi control ahora mismo? y actúa.
+
+2. Empieza con el final en mente
+El autor te pide diseñar el plano de tu vida igual que el plano de una casa 
+.
+Hoy: Los emprendedores exitosos crean road‑maps y story‑maps que anticipan la salida a nuevos mercados o la vía a series A y B antes de escribir una sola línea de código.
+Ejemplo: Antes de fundar tu e‑commerce, bosqueja la “foto final”: ¿venta, franquicia, impacto social? Esa imagen dirige tu branding, la cultura interna y las métricas que importan.
+
+3. Primero lo primero
+Covey recomienda distinguir lo importante de lo urgente y vivir en el Cuadrante 2 —planear, prevenir, construir relaciones— 
+.
+Hoy: Con notificaciones 24/7 y sprints semanales, la disciplina está en programar bloques de “Deep Work” y decir “no” a features triviales que sólo inflan el backlog.
+Ejemplo: Usa un calendario compartido con tu socio donde bloquees horas sin reuniones para avanzar en el MVP; cada “no” a una llamada innecesaria es un “sí” a tu ventaja competitiva.
+
+4. Piensa “Yo gano / Tú ganas”
+La mentalidad de escasez quedó atrás; Covey llama a ver la vida como un “buffet ilimitado” 
+.
+Hoy: Las open‑source communities prueban que compartir código y datos atrae talento, inversión y feedback gratuito, generando victorias para todos.
+Ejemplo: Lanza tu API básica gratis; cuanto más crezca el ecosistema que la usa, mayor será tu base de clientes premium. Win‑win al estilo 2025.
+
+5. Busca primero comprender y luego ser comprendido
+El capítulo enfatiza oír antes de vender: “Escucha, o tu lengua te hará sordo” 
+.
+Hoy: En un mercado saturado de pitch decks, el diferenciador es la empatía con el problema del usuario. UX‑research y entrevistas profundas valen más que diez ads en TikTok.
+Ejemplo: Antes de agregar un chatbot con IA, pasa una semana observando cómo tus clientes reales interactúan con soporte; diseña la solución desde su dolor, no desde tu stack técnico.
+
+6. Haz sinergia
+Cuando cada miembro aporta su talento, 1 + 1 puede ser 3 
+.
+Hoy: Los equipos distribuidos mezclan diseñadores en São Paulo, data scientists en Nairobi y marketers en CDMX. Las mejores startups usan metodologías ágiles multinacionales para combinar perspectivas diversas.
+Ejemplo: Organiza hack‑days remotos donde mezcla tu equipo de ventas con desarrollo para co‑crear nuevas features. Esa diversidad genera ideas que ningún silo produciría.
+
+7. Afila tu sierra
+El hábito final invita a renovar cuerpo, mente, corazón y alma 
+.
+Hoy: El burn‑out acecha a founders que “codean” 18 horas diarias. El biohacking y la salud mental son inversiones, no lujos.
+Ejemplo práctico:
+
+Cuerpo: pausa con una sesión de HIIT de 20 minutos cada mediodía.
+
+Mente: aparta media hora diaria para learning sprints en IA o no‑code.
+
+Corazón: programa cafés virtuales con mentores y pares.
+
+Alma: desconéctate una tarde a la semana; la creatividad florece fuera de Slack.
+Como dijo Lincoln: “Si tuviera ocho horas para cortar un árbol, dedicaría cuatro a afilar mi sierra” 
+.
+
+Cierre y llamada a la acción
+Covey escribió este libro para darte esperanza de que puedes cambiar hábitos, relaciones y resultados 
+.
+Mi reto para ti: elige dos hábitos que hoy sean tus cuellos de botella empresariales, anótalos y aplica un “pasito” diario —pequeñas acciones que, compuestas, moverán montañas.
+Recuerda: las grandes startups no fracasan por falta de ideas sino por hábitos inefectivos. ¡Afila tu sierra y nos vemos en la cima!
